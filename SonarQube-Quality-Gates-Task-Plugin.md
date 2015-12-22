@@ -8,8 +8,8 @@
 Select "SonarQube - Quality Gate" from add task drop down list.
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/sonarqube_task_new.PNG)
 
-### Configure your scan task
-![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/nessus_task_configure.png)
+### Configure your task
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/sonarqube_task_configure.png)
 
 ### Store your scan result 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/nessus_task_artifact.png)
