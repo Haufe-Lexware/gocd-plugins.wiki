@@ -14,12 +14,16 @@ On your SonarQube server go to "Quality Gates" and add your project to a Quality
 After configuring a quality gate for your project run a SonarQube scan on your project. After completion, you will see a quality gate result on the dashboard of your project. (see red box on the screen)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/sonarqube_qualitygate_result.PNG)
 
-## Add and configure task in your pipeline
+## Add and configure a task in your pipeline
 ### Add the SonarQube Quality Gates task to your pipeline 
 Select "SonarQube - Quality Gate" from add task drop down list.
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/sonarqube_task_new.PNG)
 
 ### Configure your task
+Enter the project key of your SonarQube project in the task configuration. Your SonarQube project key is displayed at the bottom of your SonarQube project dashboard.
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/sonarqube_find_project_key.PNG)
+
+Select if the task will fail on a quality gate warning or error. If there is no quality gate defined for your project, the task will also fail and stop your pipeline. 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/sonarqube_task_configure.png)
 
 ### Store your scan result 
@@ -33,6 +37,5 @@ Select "SonarQube - Quality Gate" from add task drop down list.
 
 ### Scan result 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/nessus_task_result.png)
-
 
 
