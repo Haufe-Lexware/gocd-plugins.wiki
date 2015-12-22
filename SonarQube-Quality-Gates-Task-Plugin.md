@@ -1,7 +1,10 @@
 ## Install plugin
 * Download [gocd-sonarqube-qualitygates-plugin](https://github.com/Haufe-Lexware/gocd-plugins/blob/master/bin/gocd-sonar-qualitygates-plugin-1.0.0.jar)
 * Copy it to Go.CD server plugin external folder (path to go-server/plugins/external)
-* Restart go-server service
+* Restart go-server service. See [analyzing source code](http://docs.sonarqube.org/display/SONAR/Analyzing+Source+Code) in SonarQube documentation for that.
+
+## Define a quality gate in SonarQube
+A SonarQube scan has to be already configured for your project. You can use sonar-runner or maven, gradle, msbuild plugins provided by SonarQube for scanning your project. 
 
 ## Add and configure task in your pipeline
 ### Add the SonarQube Quality Gates task to your pipeline 
