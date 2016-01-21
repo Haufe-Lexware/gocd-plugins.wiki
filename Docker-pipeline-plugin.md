@@ -44,7 +44,7 @@ Using the example data used in the screenshots above, it will result in the foll
 
 If you specify a dockerfile name:
 
-docker build --tag=registry.haufe.io/testdocker --file=path_to_the_dockerfile/Dockerfile2
+docker build --tag=registry.example.io/testdocker --file=path_to_the_dockerfile/Dockerfile2
 
 If you do not specify a dockerfile name:
 
@@ -52,7 +52,7 @@ docker build -t registry.example.io/testdocker path_to_the_dockerfile (which is 
 
 **Tag command**:
 
-docker tag -f registry.example.io/testdocker registry.haufe.io/username/testdocker:${GO_PIPELINE_LABEL}.latest.dev 
+docker tag -f registry.example.io/testdocker registry.example.io/username/testdocker:${GO_PIPELINE_LABEL}.latest.dev 
 
 (where ${GO_PIPELINE_LABEL} will be replaced with your pipeline label. You don't have to use it, it's optional.)
 
