@@ -37,3 +37,20 @@ The plugin must be configured by entering some values in the following fields:
 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data1.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data2.JPG)
+
+Using the example data used in the screenshots above, it will result in the following docker commands:
+**Build command**: 
+If you specify a dockerfile name:
+docker build --tag=registry.haufe.io/testdocker --file=path_to_the_dockerfile/Dockerfile2
+If you do not specify a dockerfile name:
+docker build -t registry.example.io/testdocker path_to_the_dockerfile (which is constructed automatically)
+
+**Tag command**:
+docker tag -f registry.example.io/testdocker registry.haufe.io/username/testdocker:${GO_PIPELINE_LABEL}.latest.dev 
+(where ${GO_PIPELINE_LABEL} will be replaced with your pipeline label. You don't have to use it, it's optional.)
+
+**Login command**:
+docker login --username=username --password=password --email=username@company.com https://registry.example.io
+
+**Push command**:
+docker push registry.example.io/testdocker:${GO_PIPELINE_LABEL}.latest.dev
