@@ -35,7 +35,7 @@ The plugin must be configured by entering some values in the following fields:
 
 * **Registry URL for login** - the registry on which you are logging in.
 
-![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data1.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data2.JPG)
 
 Using the example data used in the screenshots above, it will result in the following docker commands:
