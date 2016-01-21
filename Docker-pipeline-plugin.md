@@ -53,6 +53,7 @@ docker build -t registry.example.io/testdocker path_to_the_dockerfile (which is 
 **Tag command**:
 
 docker tag -f registry.example.io/testdocker registry.haufe.io/username/testdocker:${GO_PIPELINE_LABEL}.latest.dev 
+
 (where ${GO_PIPELINE_LABEL} will be replaced with your pipeline label. You don't have to use it, it's optional.)
 
 **Login command**:
