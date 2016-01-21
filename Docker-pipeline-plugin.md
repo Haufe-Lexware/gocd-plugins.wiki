@@ -41,7 +41,9 @@ The plugin must be configured by entering some values in the following fields:
 Using the example data used in the screenshots above, it will result in the following docker commands:
 
 **Build command**: 
+
 If you specify a dockerfile name:
+
 docker build --tag=registry.haufe.io/testdocker --file=path_to_the_dockerfile/Dockerfile2
 If you do not specify a dockerfile name:
 docker build -t registry.example.io/testdocker path_to_the_dockerfile (which is constructed automatically)
