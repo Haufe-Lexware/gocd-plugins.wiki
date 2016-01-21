@@ -64,4 +64,4 @@ docker login --username=username --password=password --email=username@company.co
 
 docker push registry.example.io/testdocker:${GO_PIPELINE_LABEL}.latest.dev
 
-### After pushing was successfully done, the plugin cleans up everything (ALL THE IMAGES, not just the images built or tagged using the plugin) !
+### The plugin cleans up everything, whether all the commands have been successfully executed or not (ALL THE IMAGES, not just the images built or tagged using the plugin) !
