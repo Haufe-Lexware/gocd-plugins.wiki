@@ -17,13 +17,13 @@ The plugin must be configured by entering some values in the following fields:
 
 * **Image name** - the name of the resulting image.
 
-* **Docker file name** - this is optional and should only be used if there are more than one dockerfile in your material.
+* **Docker file path and its name** - this is optional and should only be used if there are more than one dockerfile in your material or if the dockerfile is in one of the materials folders.
 
 ### --Tag settings--
 
 * **Username** - it will precede the image name. For example, if Username is username and Image name is testdocker, the image name will be: username/testdocker. If the registry is also set to registry.example.io, the image name will be: registry.example.io/username/testdocker. **This is not the username which will be used in the docker login command !**
 
-* **Image tag** - the tag of the image which will be pushed. Like in the picture below, you can also include information about the pipeline.
+* **Image tag 1, 2, 3** - the tag of the images which will be pushed. Like in the picture below, you can also include information about the pipeline.
 
 ### --Login settings--
 
@@ -33,7 +33,7 @@ The plugin must be configured by entering some values in the following fields:
 
 * **E-mail adress** - the e-mail adress which will be used in the docker login command.
 
-* **Registry URL for login** - the registry on which you are logging in.
+* **Registry URL for login** - the registry on which you are logging in and pushing.
 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data1.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data2.JPG)
