@@ -23,7 +23,7 @@ The plugin must be configured by entering some values in the following fields:
 
 * **Username** - it will precede the image name. For example, if Username is username and Image name is testdocker, the image name will be: username/testdocker. If the registry is also set to registry.example.io, the image name will be: registry.example.io/username/testdocker. **This is not the username which will be used in the docker login command !**
 
-* **Image tag 1, 2, 3** - the tag of the images which will be pushed. Like in the picture below, you can also include information about the pipeline.
+* **Image tag 1, 2, 3** - the tag of the images which will be pushed. Like in the picture below, you can also include information about the pipeline. Image tag 2 and Image tag 3 are optional.
 
 ### --Login settings--
 
