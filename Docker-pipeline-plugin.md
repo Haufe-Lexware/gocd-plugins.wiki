@@ -10,6 +10,10 @@ A task of type **Docker pipeline plugin** needs to be added
 
 ## Configuring the plugin
 The plugin must be configured by entering some values in the following fields:
+
+### --Clean before build--
+* **Clean before build** - check if you want to perform a restart of the docker service, removal of all images and containers.
+
 ### --Build settings--
 * **Registry** - this is optional, and it will precede the image name.
      For example, if Registry is set to registry.example.io and Image name is set to testdocker, the image name will be:
@@ -42,19 +46,13 @@ Using the example data used in the screenshots above, it will result in the foll
 
 **Build command**: 
 
-If you specify a dockerfile name:
+If you specify a dockerfile path and its name:
 
 docker build --tag=registry.example.io/testdocker --file=path_to_the_dockerfile/Dockerfile2
 
-If you do not specify a dockerfile name:
+If you do not specify a dockerfile path and its name:
 
-docker build -t registry.example.io/testdocker path_to_the_dockerfile (which is constructed automatically)
-
-**Tag command**:
-
-docker tag -f registry.example.io/testdocker registry.example.io/username/testdocker:${GO_PIPELINE_LABEL}.latest.dev 
-
-(where ${GO_PIPELINE_LABEL} will be replaced with your pipeline label. You don't have to use it, it's optional.)
+docker build -t registry.example.io/testdocker path_to_the_dockerfile
 
 **Login command**:
 
@@ -62,6 +60,6 @@ docker login --username=username --password=password --email=username@company.co
 
 **Push command**:
 
-docker push registry.example.io/testdocker:${GO_PIPELINE_LABEL}.latest.dev
+docker push registry.example.io/testdocker:latest.dev
 
 ### The plugin cleans up everything, whether all the commands have been successfully executed or not (ALL THE IMAGES, not just the images built or tagged using the plugin) !
