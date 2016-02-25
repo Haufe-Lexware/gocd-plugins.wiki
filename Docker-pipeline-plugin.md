@@ -39,6 +39,7 @@ Note: The plugin also takes the registry name (for example: registry.example.io 
 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data1.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data2.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data3.JPG)
 
 Using the example data used in the screenshots above, it will result in the following docker commands:
 
