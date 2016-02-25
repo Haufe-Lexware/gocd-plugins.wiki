@@ -62,4 +62,6 @@ docker login --username=username_for_logging_in --password=password --email=exam
 * docker push registry.example.io/username_for_tagging/imagename:imagetag2
 * docker push registry.example.io/username_for_tagging/imagename:imagetag3
 
+Note: if you fill only the _Image tag 1_ field, it will only push the image with the tag you specified.
+
 ### The plugin cleans up everything after execution, whether all the commands have been successfully executed or not (ALL THE IMAGES AND CONTAINERS, not just the images built or tagged using the plugin) !
