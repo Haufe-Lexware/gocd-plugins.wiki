@@ -15,17 +15,15 @@ The plugin must be configured by entering some values in the following fields:
 * **Clean before build** - check if you want to perform a restart of the docker service, removal of all images and containers.
 
 ### --Build settings--
-* **Registry** - this is optional, and it will precede the image name.
-     For example, if Registry is set to registry.example.io and Image name is set to testdocker, the image name will be:
-     registry.example.io/testdocker.
-
 * **Image name** - the name of the resulting image.
 
 * **Docker file path and its name** - this is optional and should only be used if there are more than one dockerfile in your material or if the dockerfile is in one of the materials folders.
 
+Note: The plugin also takes the registry name (for example: registry.example.io from https://registry.example.io/v2) and the _username_ from the **Tag settings** (if this field is empty, it takes the _username_ from **Login settings** and constructs the tag as follows: registry.example.io/username/imagename
+
 ### --Tag settings--
 
-* **Username** - it will precede the image name. For example, if Username is username and Image name is testdocker, the image name will be: username/testdocker. If the registry is also set to registry.example.io, the image name will be: registry.example.io/username/testdocker. **This is not the username which will be used in the docker login command !**
+* **Username** - it will precede the image name. **This is not the username which will be used in the docker login command !**
 
 * **Image tag 1, 2, 3** - the tag of the images which will be pushed. Like in the picture below, you can also include information about the pipeline. Image tag 2 and Image tag 3 are optional.
 
@@ -48,18 +46,20 @@ Using the example data used in the screenshots above, it will result in the foll
 
 If you specify a dockerfile path and its name:
 
-docker build --tag=registry.example.io/testdocker --file=path_to_the_dockerfile/Dockerfile2
+docker build --tag=registry.example.io/username_for_tagging/imagename --file=example/path/Dockerfile
 
 If you do not specify a dockerfile path and its name:
 
-docker build -t registry.example.io/testdocker path_to_the_dockerfile
+docker build -t registry.example.io/username_for_tagging/imagename example/path
 
 **Login command**:
 
-docker login --username=username --password=password --email=username@company.com https://registry.example.io
+docker login --username=username_for_logging_in --password=password --email=example@email.com https://registry.example.io/v2
 
 **Push command**:
 
-docker push registry.example.io/testdocker:latest.dev
+docker push registry.example.io/username_for_tagging/imagename:imagetag1
+docker push registry.example.io/username_for_tagging/imagename:imagetag2
+docker push registry.example.io/username_for_tagging/imagename:imagetag3
 
-### The plugin cleans up everything, whether all the commands have been successfully executed or not (ALL THE IMAGES, not just the images built or tagged using the plugin) !
+### The plugin cleans up everything after execution, whether all the commands have been successfully executed or not (ALL THE IMAGES AND CONTAINERS, not just the images built or tagged using the plugin) !
