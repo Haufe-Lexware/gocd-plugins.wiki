@@ -58,8 +58,8 @@ docker login --username=username_for_logging_in --password=password --email=exam
 
 **Push command**:
 
-docker push registry.example.io/username_for_tagging/imagename:imagetag1
-docker push registry.example.io/username_for_tagging/imagename:imagetag2
-docker push registry.example.io/username_for_tagging/imagename:imagetag3
+* docker push registry.example.io/username_for_tagging/imagename:imagetag1
+* docker push registry.example.io/username_for_tagging/imagename:imagetag2
+* docker push registry.example.io/username_for_tagging/imagename:imagetag3
 
 ### The plugin cleans up everything after execution, whether all the commands have been successfully executed or not (ALL THE IMAGES AND CONTAINERS, not just the images built or tagged using the plugin) !
