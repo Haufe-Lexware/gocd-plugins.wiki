@@ -19,7 +19,7 @@ The plugin must be configured by entering some values in the following fields:
 
 * **Docker file path and its name** - this is optional and should only be used if there are more than one dockerfile in your material or if the dockerfile is in one of the materials folders.
 
-Note: The plugin also takes the registry name (for example: registry.example.io from https://registry.example.io/v2) and the _username_ from the **Tag settings** (if this field is empty, it takes the _username_ from **Login settings** and constructs the tag as follows: registry.example.io/username/imagename
+Note: The plugin also takes the registry name (for example: registry.example.io from https://registry.example.io/v2) and the _username_ from the **Tag settings** (if this field is empty, it takes the _username_ from **Login settings**) and constructs the tag as follows: registry.example.io/username/imagename
 
 ### --Tag settings--
 
