@@ -25,7 +25,7 @@ Note: The plugin also takes the registry name (for example: registry.example.io 
 
 * **Username** - it will precede the image name. **This is not the username which will be used in the docker login command !**
 
-* **Image tag 1, 2, 3** - the tag of the images which will be pushed. Like in the picture below, you can also include information about the pipeline. Image tag 2 and Image tag 3 are optional.
+* **Image tag 1, 2, 3** - the tag of the images which will be pushed. Image tag 2 and Image tag 3 are optional.
 
 ### --Login settings--
 
