@@ -15,7 +15,7 @@ The plugin must be configured by entering some values in the following fields:
 * **Clean before build** - check if you want to perform a restart of the docker service, removal of all images and containers.
 
 ### --Build settings--
-* **Image name** - the name of the resulting image.
+* **Image name** - the name of the image.
 
 * **Docker file path and its name** - this is optional and should only be used if there are more than one dockerfile in your material or if the dockerfile is in one of the materials folders.
 
