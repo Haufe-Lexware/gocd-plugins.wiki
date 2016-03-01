@@ -53,6 +53,8 @@ If you do not specify a dockerfile path and its name:
 
 docker build -t registry.example.io/username_for_tagging/imagename example/path
 
+If you do not specify a username, it will use the username you provide in the _Login settings_ section.
+
 **Login command**:
 
 docker login --username=username_for_logging_in --password=password --email=example@email.com https://registry.example.io/v2
