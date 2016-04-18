@@ -22,7 +22,7 @@ The plugin must be configured by entering some values in the following fields:
 * **Build args** - you can specify build args that you want to be used in the docker build command.
 You can specify multiple build args, separated by the ";" character, or you can use whatever separator you want, by specifying it as the first character.
 Examples: 
-version_major=2;version_minor=3
+version_major=2;version_minor=3 or 
 |version_major=2|version_minor=3
 
 Note: The plugin also takes the registry name (for example: registry.example.io from https://registry.example.io/v2) and the _username_ from the **Tag settings** (if this field is empty, it takes the _username_ from **Login settings**) and constructs the tag as follows: registry.example.io/username/imagename
@@ -34,7 +34,7 @@ Note: The plugin also takes the registry name (for example: registry.example.io 
 * **Image tags** - the tags of the image which will be pushed.
 You can specify multiple tags, separated by the ";" character, or you can use whatever separator you want, by specifying it as the first character.
 Examples: 
-dev;test;1.0.0
+dev;test;1.0.0 or 
 |dev|test|1.0.0
 
 ### --Login settings--
