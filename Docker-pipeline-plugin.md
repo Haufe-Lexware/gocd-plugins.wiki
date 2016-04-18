@@ -19,13 +19,23 @@ The plugin must be configured by entering some values in the following fields:
 
 * **Docker file path and its name** - this is optional and should only be used if there are more than one dockerfile in your material or if the dockerfile is in one of the materials folders.
 
+* **Build args** - you can specify build args that you want to be used in the docker build command.
+You can specify multiple build args, separated by the ";" character, or you can use whatever separator you want, by specifying it as the first character.
+Examples: 
+version_major=2;version_minor=3
+|version_major=2|version_minor=3
+
 Note: The plugin also takes the registry name (for example: registry.example.io from https://registry.example.io/v2) and the _username_ from the **Tag settings** (if this field is empty, it takes the _username_ from **Login settings**) and constructs the tag as follows: registry.example.io/username/imagename
 
 ### --Tag settings--
 
 * **Username** - it will precede the image name. **This is not the username which will be used in the docker login command !**
 
-* **Image tag 1, 2, 3** - the tag of the images which will be pushed. Image tag 2 and Image tag 3 are optional.
+* **Image tags** - the tags of the image which will be pushed.
+You can specify multiple tags, separated by the ";" character, or you can use whatever separator you want, by specifying it as the first character.
+Examples: 
+dev;test;1.0.0
+|dev|test|1.0.0
 
 ### --Login settings--
 
