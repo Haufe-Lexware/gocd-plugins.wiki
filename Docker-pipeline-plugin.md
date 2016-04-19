@@ -83,4 +83,4 @@ Note: if you fill only the _Image tag 1_ field, it will only push the image with
 
 ### The plugin cleans up everything if you check one of the cleaning options (it deletes ALL THE IMAGES AND RUNNING CONTAINERS, not just the images built or tagged using the plugin). 
 
-If you selected the "Clean after build option", the plugin cleans everything (it deletes ALL THE IMAGES AND RUNNING CONTAINERS, not just the images built or tagged using the plugin), whether all the commands have been successfully executed or not.
+### If you selected the "Clean after build option", the plugin cleans everything (it deletes ALL THE IMAGES AND RUNNING CONTAINERS, not just the images built or tagged using the plugin), whether all the commands have been successfully executed or not.
