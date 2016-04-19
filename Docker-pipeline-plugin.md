@@ -61,7 +61,7 @@ docker build -f example/path/Dockerfile -t registry.example.io/username_for_tagg
 
 If you do not specify a dockerfile path and its name:
 
-docker build -f Dockerfile -t registry.example.io/username_for_tagging/imagename example/path
+docker build -f Dockerfile -t registry.example.io/username_for_tagging/imagename .
 
 If you do not specify a username, it will use the username you provide in the _Login settings_ section.
 
