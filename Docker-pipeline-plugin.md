@@ -47,9 +47,9 @@ dev;test;1.0.0 or
 
 * **Registry URL for login** - the registry on which you are logging in and pushing.
 
---Clean after build--
+### --Clean after build--
 
-Clean after build - check if you want to perform a restart of the docker service, removal of all images and containers.
+* **Clean after build** - check if you want to perform a restart of the docker service, removal of all images and containers.
 
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data1.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data2.JPG)
