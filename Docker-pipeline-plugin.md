@@ -47,6 +47,10 @@ dev;test;1.0.0 or
 
 * **Registry URL for login** - the registry on which you are logging in and pushing.
 
+--Clean after build--
+
+Clean after build - check if you want to perform a restart of the docker service, removal of all images and containers.
+
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data1.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data2.JPG)
 ![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_pipeline_plugin_data3.JPG)
@@ -77,4 +81,4 @@ docker login --username=username_for_logging_in --password=password --email=exam
 
 Note: if you fill only the _Image tag 1_ field, it will only push the image with the tag you specified.
 
-### The plugin cleans up everything after execution, whether all the commands have been successfully executed or not (ALL THE IMAGES AND CONTAINERS, not just the images built or tagged using the plugin) !
+### The plugin cleans up everything if you check one of the cleaning options. If you selected the "Clean after build option", the plugin cleans everything (it deletes ALL THE IMAGES AND RUNNING CONTAINERS, not just the images built or tagged using the plugin), whether all the commands have been successfully executed or not.
