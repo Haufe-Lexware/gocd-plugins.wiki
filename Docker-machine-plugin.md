@@ -15,3 +15,5 @@ A task of type **Docker Machine** needs to be added.
 * Remove machine and/or configuration before creating a new one - if checked, the _docker-machine rm_ will be executed, along with the _--force_ flag.
 
 ** You can choose between three predefined drivers: generic, vmwarevsphere and azure. Each one comes with predefined values for some fields.
+
+** NOT YET COMPLETE **
