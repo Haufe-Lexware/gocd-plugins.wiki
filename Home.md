@@ -10,6 +10,9 @@ Execute nessus security scans from go.CD. Configure your pipeline bahaviour base
 
 Manage a host on a Check_MK monitoring server from a go.cd pipeline. Add or remove hosts directly to Check_MK using pipelines. More at [Check_MK Monitoring Wiki Page](https://github.com/Haufe-Lexware/gocd-plugins/wiki/Check_Mk-Monitoring-Task-Plugin)
 
-## Docker pipeline plugin
+## Docker task plugin
 
-Builds a docker image from you material, tags it with the tag you set, pushes it to a registry you specify and then cleans up everything. More at [Docker pipeline plugin](https://github.com/Haufe-Lexware/gocd-plugins/wiki/Docker-plugin)
+Builds a docker image from you material, tags it with the tag you set, pushes it to a registry you specify and then cleans up everything. More at [Docker task plugin](https://github.com/Haufe-Lexware/gocd-plugins/wiki/Docker-plugin)
+
+## Docker compose plugin
+Executes docker compose build, pull, rm, stop, up commands. More at [Docker compose plugin](https://github.com/Haufe-Lexware/gocd-plugins/wiki/Docker-compose-plugin)
