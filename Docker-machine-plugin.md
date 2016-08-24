@@ -16,4 +16,4 @@ A task of type **Docker Machine** needs to be added.
 
 ** You can choose between three predefined drivers: generic, vmwarevsphere and azure. Each one comes with predefined values for some fields.
 
-** NOT YET COMPLETE **
+** - NOT YET COMPLETE -
