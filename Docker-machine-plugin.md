@@ -18,7 +18,9 @@ A task of type **Docker Machine** needs to be added.
 
 ## Screenshots
 
-![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_add.JPG)
-![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_add.JPG)
-![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_add.JPG)
-![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_add.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_data1.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_data2.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_data3.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_data4.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_data5.JPG)
+![](https://raw.githubusercontent.com/wiki/Haufe-Lexware/gocd-plugins/img/docker_machine_plugin_data6.JPG)
